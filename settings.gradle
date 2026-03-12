@@ -1,0 +1,3 @@
+rootProject.name = 'eshop-dsl-java'
+
+include 'calculator'

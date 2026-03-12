@@ -1,0 +1,12 @@
+subprojects {
+    apply plugin: 'java-library'
+
+    group = 'com.optivem.eshop.dsl'
+    version = '0.0.1-SNAPSHOT'
+
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(21)
+        }
+    }
+}
