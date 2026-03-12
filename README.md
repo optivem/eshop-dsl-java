@@ -1,2 +1,1 @@
-# eshop-dsl-java
-eShop DSL (Java)
+# eShop DSL (Java)
